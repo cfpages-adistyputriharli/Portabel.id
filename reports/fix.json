@@ -1,0 +1,34 @@
+{
+  "site": "https://portabel.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/404/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/feed/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
